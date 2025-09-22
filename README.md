@@ -1,6 +1,6 @@
 # 🎯 CSFloat Trades
 
-> **Advanced CS:GO Trading Bot & Market Analysis Dashboard**
+> **Advanced CS2 Trading Bot & Market Analysis Dashboard**
 
 A sophisticated Python application that automatically identifies profitable arbitrage opportunities on the CSFloat marketplace through real-time market scanning and multi-strategy analysis.
 
@@ -51,7 +51,7 @@ Csfloat-Trades/
 ### Prerequisites
 - Python 3.7+
 - CSFloat API access
-- Basic knowledge of CS:GO trading
+- Basic knowledge of CS2 trading
 
 ### Installation Steps
 
@@ -147,8 +147,8 @@ Analyzes item characteristics likely to attract collector premiums and overpay o
 
 ## 🎯 Target Users
 
-- **Professional CS:GO Traders** seeking automated opportunity identification
-- **Market Analysts** researching CS:GO skin market trends
+- **Professional CS2 Traders** seeking automated opportunity identification
+- **Market Analysts** researching CS2 skin market trends
 - **Arbitrage Traders** looking for cross-platform price differences
 - **Investment Researchers** analyzing gaming asset markets
 
@@ -169,6 +169,6 @@ This project is for educational purposes. Please ensure compliance with CSFloat'
 
 ---
 
-**⚠️ Disclaimer**: This tool is for educational and research purposes. Always perform your own analysis before making trading decisions. CS:GO trading involves financial risk.
+**⚠️ Disclaimer**: This tool is for educational and research purposes. Always perform your own analysis before making trading decisions. CS2 trading involves financial risk.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github)](https://github.com/ernsahin/Csfloat-Trades)
